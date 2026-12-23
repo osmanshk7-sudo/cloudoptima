@@ -1,0 +1,8 @@
+Overview OK
+Workflow scheduler OK
+Batch scheduling OK
+Revenue optimizer OK
+CPU monitoring OK
+Benchmarks OK
+Cycle error correctly displayed
+Generated workflow OK

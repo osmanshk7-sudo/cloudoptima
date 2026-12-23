@@ -1,0 +1,155 @@
+{
+  "graph": {
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "est": {
+      "A": 0,
+      "B": 2000,
+      "C": 2000,
+      "D": 6000,
+      "E": 12000
+    },
+    "eft": {
+      "A": 2000,
+      "B": 5000,
+      "C": 6000,
+      "D": 12000,
+      "E": 14000
+    },
+    "makespan": 14000,
+    "critical_path": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ]
+  },
+  "batch": [
+    {
+      "strategy": "FCFS",
+      "order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "waiting_ms": [
+        0,
+        8000,
+        10000,
+        15000
+      ],
+      "finish_ms": [
+        8000,
+        10000,
+        15000,
+        16000
+      ],
+      "average_wait_ms": 8250.0,
+      "average_turnaround_ms": 12250.0
+    },
+    {
+      "strategy": "SJF",
+      "order": [
+        "D",
+        "B",
+        "C",
+        "A"
+      ],
+      "waiting_ms": [
+        0,
+        1000,
+        3000,
+        8000
+      ],
+      "finish_ms": [
+        1000,
+        3000,
+        8000,
+        16000
+      ],
+      "average_wait_ms": 3000.0,
+      "average_turnaround_ms": 7000.0
+    },
+    {
+      "strategy": "LJF",
+      "order": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "waiting_ms": [
+        0,
+        8000,
+        13000,
+        15000
+      ],
+      "finish_ms": [
+        8000,
+        13000,
+        15000,
+        16000
+      ],
+      "average_wait_ms": 9000.0,
+      "average_turnaround_ms": 13000.0
+    }
+  ],
+  "bookings": {
+    "greedy": {
+      "accepted": [
+        {
+          "job_id": "A",
+          "start_time": 8,
+          "end_time": 10,
+          "revenue_usd": 50
+        },
+        {
+          "job_id": "C",
+          "start_time": 10,
+          "end_time": 11,
+          "revenue_usd": 40
+        },
+        {
+          "job_id": "D",
+          "start_time": 11,
+          "end_time": 13,
+          "revenue_usd": 60
+        }
+      ],
+      "revenue": 150
+    },
+    "optimal": {
+      "accepted": [
+        {
+          "job_id": "B",
+          "start_time": 9,
+          "end_time": 12,
+          "revenue_usd": 300
+        }
+      ],
+      "revenue": 300
+    },
+    "gap_pct": 50.0
+  },
+  "cpu": {
+    "divide_conquer": {
+      "start_idx": 1,
+      "end_idx": 5,
+      "max_sum": 9
+    },
+    "kadane": {
+      "start_idx": 1,
+      "end_idx": 5,
+      "max_sum": 9
+    },
+    "start_timestamp": 1,
+    "end_timestamp": 5,
+    "agree": true
+  }
+}

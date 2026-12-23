@@ -1,0 +1,17 @@
+{
+  "timestamps": 4,
+  "top": [
+    {
+      "timestamp": 2,
+      "cpu_delta": 7
+    },
+    {
+      "timestamp": 1,
+      "cpu_delta": 2
+    },
+    {
+      "timestamp": 3,
+      "cpu_delta": -1
+    }
+  ]
+}
