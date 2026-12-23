@@ -1,0 +1,54 @@
+module,algorithm,n,runtime_ms,edges,makespan_ms,average_wait_ms,revenue,accepted,gap_pct,max_sum
+graph,Kahn+CP fan=2,100,0.123093,100,3428,,,,,
+graph,Kahn+CP fan=8,100,0.186678,416,12003,,,,,
+batch,FCFS,100,0.023675,,,21634.11,,,,
+batch,SJF,100,0.033019,,,14147.78,,,,
+batch,LJF,100,0.028182,,,30679.42,,,,
+booking,Activity Selection,100,0.031557,,,,1878,8,26.15021627998427,
+booking,Weighted DP,100,0.079408,,,,2543,7,0,
+graph,Kahn+CP fan=2,1000,1.518676,1061,6646,,,,,
+graph,Kahn+CP fan=8,1000,3.120746,4198,21657,,,,,
+batch,FCFS,1000,0.435287,,,246353.413,,,,
+batch,SJF,1000,0.597928,,,167213.62,,,,
+batch,LJF,1000,0.455187,,,334203.461,,,,
+booking,Activity Selection,1000,0.46465,,,,15062,59,19.286211885751033,
+booking,Weighted DP,1000,1.827194,,,,18661,55,0,
+graph,Kahn+CP fan=2,10000,19.610123,10090,9802,,,,,
+graph,Kahn+CP fan=8,10000,49.046566,40479,34264,,,,,
+batch,FCFS,10000,2.709005,,,2512980.0088,,,,
+batch,SJF,10000,4.875964,,,1686903.0757,,,,
+batch,LJF,10000,4.467528,,,3334290.7547,,,,
+booking,Activity Selection,10000,6.628908,,,,158381,628,16.997180500382573,
+booking,Weighted DP,10000,28.595522,,,,190814,579,0,
+graph,Kahn+CP fan=2,50000,255.870498,50198,12489,,,,,
+graph,Kahn+CP fan=8,50000,514.22966,199844,42515,,,,,
+batch,FCFS,50000,14.477809,,,12514112.16106,,,,
+batch,SJF,50000,32.655325,,,8328880.56012,,,,
+batch,LJF,50000,47.044702,,,16660465.64296,,,,
+booking,Activity Selection,50000,91.522851,,,,778400,3085,19.51002867403526,
+booking,Weighted DP,50000,238.172117,,,,967077,2866,0,
+search,Binary DP,100,0.064947,,,,,,,
+search,Linear DP,100,0.106619,,,,,,,
+search,Binary DP,500,0.388868,,,,,,,
+search,Linear DP,500,2.058629,,,,,,,
+search,Binary DP,1000,1.096419,,,,,,,
+search,Linear DP,1000,12.811222,,,,,,,
+search,Binary DP,3000,4.816125,,,,,,,
+search,Linear DP,3000,112.58329,,,,,,,
+search,Binary DP,5000,6.871639,,,,,,,
+search,Linear DP,5000,373.520074,,,,,,,
+cpu,Divide & Conquer,1000,3.066416,,,,,,,439
+cpu,Kadane,1000,0.169402,,,,,,,439
+telemetry,Merge Sort,1000,2.284775,,,,,,,
+cpu,Divide & Conquer,10000,31.03641,,,,,,,3720
+cpu,Kadane,10000,2.100541,,,,,,,3720
+telemetry,Merge Sort,10000,27.249053,,,,,,,
+cpu,Divide & Conquer,50000,132.39295,,,,,,,9999
+cpu,Kadane,50000,10.358519,,,,,,,9999
+telemetry,Merge Sort,50000,163.761615,,,,,,,
+cpu,Divide & Conquer,100000,276.400927,,,,,,,18388
+cpu,Kadane,100000,20.076297,,,,,,,18388
+telemetry,Merge Sort,100000,323.308862,,,,,,,
+cpu,Divide & Conquer,500000,1734.282476,,,,,,,76903
+cpu,Kadane,500000,116.707307,,,,,,,76903
+telemetry,Merge Sort,500000,1902.336344,,,,,,,

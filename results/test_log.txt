@@ -1,0 +1,32 @@
+test_actual_cycle (test_algorithms.GraphTests.test_actual_cycle) ... ok
+test_bad_dependency (test_algorithms.GraphTests.test_bad_dependency) ... ok
+test_bad_duration (test_algorithms.GraphTests.test_bad_duration) ... ok
+test_critical_path (test_algorithms.GraphTests.test_critical_path) ... ok
+test_disconnected (test_algorithms.GraphTests.test_disconnected) ... ok
+test_empty (test_algorithms.GraphTests.test_empty) ... ok
+test_generated (test_algorithms.GraphTests.test_generated) ... ok
+test_long_chain (test_algorithms.GraphTests.test_long_chain) ... ok
+test_self_cycle (test_algorithms.GraphTests.test_self_cycle) ... ok
+test_bad_booking (test_algorithms.GreedyTests.test_bad_booking) ... ok
+test_batch (test_algorithms.GreedyTests.test_batch) ... ok
+test_empty_batch (test_algorithms.GreedyTests.test_empty_batch) ... ok
+test_sjf_exhaustive (test_algorithms.GreedyTests.test_sjf_exhaustive) ... ok
+test_roundtrip (test_algorithms.IOTests.test_roundtrip) ... ok
+test_empty (test_algorithms.TelemetryTests.test_empty) ... ok
+test_example (test_algorithms.TelemetryTests.test_example) ... ok
+test_exhaustive_random (test_algorithms.TelemetryTests.test_exhaustive_random) ... ok
+test_merge_sort (test_algorithms.TelemetryTests.test_merge_sort) ... ok
+test_negative (test_algorithms.TelemetryTests.test_negative) ... ok
+test_shards (test_algorithms.TelemetryTests.test_shards) ... ok
+test_tie (test_algorithms.TelemetryTests.test_tie) ... ok
+test_empty (test_algorithms.WeightedTests.test_empty) ... ok
+test_example (test_algorithms.WeightedTests.test_example) ... ok
+test_exhaustive_random (test_algorithms.WeightedTests.test_exhaustive_random) ... ok
+test_search (test_algorithms.WeightedTests.test_search) ... ok
+test_touching (test_algorithms.WeightedTests.test_touching) ... ok
+test_zero (test_algorithms.WeightedTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.036s
+
+OK

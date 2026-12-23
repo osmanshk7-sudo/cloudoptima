@@ -1,0 +1,11 @@
+task_id,duration_ms,dependencies
+T0,26,T1
+T1,229,T0
+T2,693,T0
+T3,605,
+T4,224,T0;T2;T3
+T5,617,T4
+T6,575,
+T7,666,T5
+T8,285,T3;T4;T7
+T9,778,
